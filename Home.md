@@ -33,7 +33,7 @@ Visit: http://openeuphoria.org/index.wc
 
 # Phix
 
-Phix is Pete’s Self Hosted Hybrid Intepreter/Compile
+Phix is Pete’s Self Hosted Hybrid Intepreter/Compiler
 
 Visit: http://phix.x10.mx/
 
