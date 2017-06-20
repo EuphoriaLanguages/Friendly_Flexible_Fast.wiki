@@ -29,6 +29,8 @@ Visit http://rapideuphoria.com/index.html
 
 Based on Euphoria
 
+The updated version of Euphoria
+
 Visit: http://openeuphoria.org/index.wc
 
 # Phix
